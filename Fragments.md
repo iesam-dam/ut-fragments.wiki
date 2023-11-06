@@ -1,4 +1,4 @@
-# Fragments (fragmentos)
+# Introducción
 
 Un **Fragmento** representa una parte reutilizable de la interfaz de usuario de su aplicación.
 Un fragmento define y gestiona su propio diseño, tiene su propio ciclo de vida y puede gestionar sus
@@ -6,7 +6,7 @@ propios eventos de entrada.
 Los fragmentos no pueden vivir por sí solos. **Deben estar alojados en una actividad u otro
 fragmento.**
 
-## Reutilización (modularidad)
+# Reutilización (modularidad)
 
 Los fragmentos introducen modularidad y reutilización en la interfaz de usuario de su actividad al
 permitirle dividir la interfaz de usuario en fragmentos.
