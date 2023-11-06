@@ -15,4 +15,4 @@ Aquí se puede ver un ejemplo de una aplicación con dos fragmentos. Si la aplic
 una tablet se pueden alinear los fragmentos de forma horizontal, si es un móvil, se pueden alinear
 de forma vertical.
 
-!(/assets/fragment-screen-sizes.png)
+![Fragments](https://github.com/iesam-dam/ut-fragments/blob/master/assets/fragment-screen-sizes.png)
