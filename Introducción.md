@@ -1,4 +1,4 @@
-# Introducción
+# Fragments
 
 Un **Fragmento** representa una parte reutilizable de la interfaz de usuario de su aplicación.
 Un fragmento define y gestiona su propio diseño, tiene su propio ciclo de vida y puede gestionar sus
