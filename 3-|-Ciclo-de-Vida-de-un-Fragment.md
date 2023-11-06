@@ -12,7 +12,7 @@ tienen que inicializar cada uno de las funcionalidades: ViewModel, Observers, et
 
 ![](/assets/fragment-view-lifecycle.png)
 
-### 1. Iniciar Hilt
+# 3.1 Iniciar Hilt
 
 Para usar Hilt en un fragment hay que añadir la anotación:
 
@@ -23,7 +23,7 @@ class OffersListFragment : Fragment() {
 }
 ```
 
-### 2. Iniciar ViewBinding
+# 3.2 Iniciar ViewBinding
 
 Es importante tener en cuenta cuando hay que crear el viewBinding y cómo hay que liberarlo
 estableciendolo a null.
@@ -48,7 +48,7 @@ estableciendolo a null.
     }
 ```
 
-### 3. Configurar la vista (setupView)
+# 3.3 Configurar la vista (setupView)
 
 Si queremos personalizar la vista añadiendo eventos sobre algunos de los elementos de la interfaz de
 usuario, debemos hacerlo en el método del ciclo de vida adecuado.
@@ -67,7 +67,7 @@ usuario, debemos hacerlo en el método del ciclo de vida adecuado.
     }
 ```
 
-### 4. Crear el observer para comunicar el ViewModel y el Fragment
+# 3.4 Crear el observer para comunicar el ViewModel y el Fragment
 
 El observer se usa y se crea igual que se hace en un Activity. Lo único que cambia es el ciclo de
 vida que se usa en los Fragments:
@@ -86,7 +86,7 @@ vida que se usa en los Fragments:
     }
 ```
 
-### 5. Personalizar la Toolbar
+# 3.5 Personalizar la Toolbar
 
 La toolbar se añade en la vista que usa el fragmento así podremos tener una toolbar personalizada
 por cada fragmento. Al usar el mismo layout de la toolbar en varios fragmentos, debemos
@@ -135,7 +135,7 @@ icono que acabamos de pulsar (favorito/no favorito) podemos hacerlo de la siguie
     }
 ```
 
-### 6. Acceder a la Activity
+# 3.6 Acceder a la Activity
 
 Si queremos acceder al Actitity que ha cargado el fragment, se haría de la siguiente forma:
 
